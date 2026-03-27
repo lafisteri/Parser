@@ -1,0 +1,17 @@
+/Users/anton/Projects/Parser/bin/Debug/net9.0/Parser
+/Users/anton/Projects/Parser/bin/Debug/net9.0/Parser.deps.json
+/Users/anton/Projects/Parser/bin/Debug/net9.0/Parser.runtimeconfig.json
+/Users/anton/Projects/Parser/bin/Debug/net9.0/Parser.dll
+/Users/anton/Projects/Parser/bin/Debug/net9.0/Parser.pdb
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.AssemblyInfoInputs.cache
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.AssemblyInfo.cs
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.csproj.CoreCompileInputs.cache
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.dll
+/Users/anton/Projects/Parser/obj/Debug/net9.0/refint/Parser.dll
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.pdb
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.genruntimeconfig.cache
+/Users/anton/Projects/Parser/obj/Debug/net9.0/ref/Parser.dll
+/Users/anton/Projects/Parser/bin/Debug/net9.0/HtmlAgilityPack.dll
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.csproj.AssemblyReference.cache
+/Users/anton/Projects/Parser/obj/Debug/net9.0/Parser.csproj.Up2Date

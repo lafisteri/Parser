@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "C1fz64EhNI0=",
+  "success": true,
+  "projectFilePath": "/Users/anton/Projects/Parser/Parser.csproj",
+  "expectedPackageFiles": [
+    "/Users/anton/.nuget/packages/htmlagilitypack/1.12.4/htmlagilitypack.1.12.4.nupkg.sha512"
+  ],
+  "logs": []
+}
